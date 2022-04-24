@@ -9,7 +9,7 @@ Aside: Displaying the AR contents
 
 After setting up the image recognition capability, the next step is to create a new scene for the AR session to run on. Operated by SceneKit SDK, a SCNScene is a scene containing a hierarchy of nodes that represents different parts of our AR model. Once the scene variable is created, set this variable to the sceneview so the SwiftUI can display all the AR contents.
 
-## 2) the app connects the reference images to our desired videos: use of ARAnchor
+## 2) The app connects the reference images to our desired videos: use of ARAnchor
 
 Anchors are objects that specify the position and orientation of an item in the physical environment. After step 1, when running an AR session with the ARWorldTrackingConfiguration, ARKit is able to automatically detect the images we specified, create, and add an ARImageAnchor to the current session.
 Next, the app is instructed to pass the reference image related to that ARImageAnchor into a function called createVideoNodeFor, which basically sets up the plane and node for the corresponding video. More details in the next step.
