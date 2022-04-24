@@ -1,6 +1,6 @@
 # The completion of the app is divided into the 3 major steps below.
 
-## 1) Turn on the image recognition functionality in the app
+1) Turn on the image recognition functionality in the app
 
     With the ARKit software development kit, we are able to set up an AR configuration that establishes a correspondence between the real world and the virtual 3D space created for our AR contents. We specifically chose the ARImageTrackingConfiguration, as it detects and tracks known 2D images in the camera view.
     Now, to have the app recognize specific images, we need to define a reference image set variable and assign it to the configuration’s trackingImages property. After that, create an AR Resource group inside of the AR assets folder, input selected images there, and have the reference images set variable trace into the assets folder for the images.
