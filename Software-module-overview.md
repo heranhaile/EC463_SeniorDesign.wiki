@@ -1,0 +1,1 @@
+This section will go over the main components of this app.
