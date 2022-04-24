@@ -1,1 +1,2 @@
 Simply download the app package from this Github repository and open it with Xcode developer tools.
+To install the app onto an Apple device, connect such device to the computer running Xcode and click the build button on the top bar of Xcode.
