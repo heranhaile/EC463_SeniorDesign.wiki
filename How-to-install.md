@@ -1,0 +1,1 @@
+Simply download the app package from this Github repository and open it with Xcode developer tools.
