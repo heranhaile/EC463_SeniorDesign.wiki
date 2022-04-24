@@ -1,11 +1,5 @@
 # Replay
 
-
-
-
-
-
-
     Whenever an AV player is created for a node, we add that player to a playerDict that is set up to be a dictionary of AV players. When the same image is tracked again, the app captures it with the ARImageAnchor, and the player dictionary searches for a previously created AV player that contains the same name as the reference image to that anchor. Then, the player resets the video to its starting time and replays it.
 
 # Error Detection
