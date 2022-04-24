@@ -5,7 +5,7 @@
 With the ARKit software development kit, we are able to set up an AR configuration that establishes a correspondence between the real world and the virtual 3D space created for our AR contents. We specifically chose the ARImageTrackingConfiguration, as it detects and tracks known 2D images in the camera view. Now, to have the app recognize specific images, we need to define a reference image set variable and assign it to the configuration’s trackingImages property. After that, create an AR Resource group inside of the AR assets folder, input selected images there, and have the reference images set variable trace into the assets folder for the images.
 Once those steps are completed, start running an AR session with the configuration, and the app is able to recognize chosen images.
 
-Aside: Displaying the AR contents
+### Aside: Displaying the AR contents
 
 After setting up the image recognition capability, the next step is to create a new scene for the AR session to run on. Operated by SceneKit SDK, a SCNScene is a scene containing a hierarchy of nodes that represents different parts of our AR model. Once the scene variable is created, set this variable to the sceneview so the SwiftUI can display all the AR contents.
 
